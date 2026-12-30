@@ -1,6 +1,4 @@
 let Addtask = document.querySelector(".add-task");
-
-// Display task
 let all = document.querySelector(".all");
 let completed = document.querySelector(".completed");
 let pending = document.querySelector(".pending");
