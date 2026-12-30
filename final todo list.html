@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO LIST</title>
+    <link rel="stylesheet" href="final todo list.css">
+</head>
+<body>
+    <div class="main">
+        <header class="header">
+            <div class="heading">
+                <div class="main-heading">
+                    <p class="mytodo"> Todo </p>
+                    <p class="planing">Dream . Plan . Do</p>
+                </div>
+               
+            </div>
+            <hr class="hrline">
+        </header>
+
+        <div class="total-task">
+            <div class="count">
+                <div class="count-child count-box">
+                    <img src="pic/threedot.png" alt="threedots" class="task-pic">
+                    <div class="task-box">
+                        <h3 class="c-task c"></h3>
+                        <p class="count-heading2">Total Tasks</p>
+                    </div>
+                </div>
+                <div class="count-child count-box">
+                    <img src="pic/check.png" alt="completed" class="task-pic">
+                    <div class="task-box">
+                        <h3 class="c-completed c"></h3>
+                        <p class="count-heading">Completed</p>
+                    </div>
+                </div>
+                <div class="count-child count-box">
+                    <img src="pic/stopwatch.png" alt="pending" class="task-pic">
+                    <div class="task-box">
+                        <h3 class="c-pending c"></h3>
+                        <p class="count-heading">Pending</p>
+                    </div>
+                </div>
+            </div>
+            <div class="entask">
+                <input  type="text" id="Enter-task" placeholder="Enter a new task..."> 
+                <button class="add-task">+ Add Task</button>
+            </div>
+            <div class="all-task">
+                <button type="button" class="taskbutton all button-bg">All</button>
+                <button type="button" class="taskbutton pending"><div class="button-circle"></div>Pending</button>
+                <button type="button" class="taskbutton completed"><img src="pic/check.png" alt="check" class="button-png">Completed</button>
+                <button type="button" class="taskbutton clear-all"><img src="pic/red-trash.png" alt="trash" class="button-png">Clear All</button>
+            </div>
+        </div>
+
+        <div class="task-list">
+            
+            
+        </div>
+
+        <footer>
+            <hr class="hrline">
+            <p class="footer">"Keep going! You're doing great"</p>
+        </footer>
+    </div>
+    <script src="final todo list.js"></script>
+</body>
+</html>
